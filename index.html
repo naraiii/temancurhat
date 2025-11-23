@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>TemanCurhat - Berbagi Cerita, Tanpa Takut Dihakimi</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/artikel.css">  
+    <link rel="stylesheet" href="css/about.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="container" id="app">
+        <header class="site-header">
+            <div class="brand">
+                <div class="logo">TC</div>
+                <div class="brand-text">
+                    <h1>TemanCurhat</h1>
+                    <div class="tag">Ruang aman untuk berbagi cerita</div>
+                </div>
+            </div>
+
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="site-nav">
+                <button class="nav-btn active" data-route="home">Home</button>
+                <button class="nav-btn" data-route="curhat">Curhat</button>
+                <button class="nav-btn" data-route="artikel">Artikel</button>
+                <button class="nav-btn" data-route="chat">Chat</button>
+                <button class="nav-btn" data-route="about">About</button>
+            </nav>
+        </header>
+
+        <main id="content" class="main-content">
+            <!-- Halaman dimuat sama JS -->
+        </main>
+
+        <footer class="site-footer">
+            © <span id="year"></span> TemanCurhat — Prototype edukasi kesehatan mental.
+        </footer>
+    </div>
+
+    <div id="loader" class="loader hidden">Loading...</div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/curhat.js"></script>
+    <script src="js/chat.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+/* ABOUT PAGE */
+
+.about-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.about-container h2 {
+    margin-bottom: 8px;
+    color: var(--text);
+}
+
+.subtext {
+    color: rgba(0,0,0,0.6);
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+
+.about-card {
+    margin-bottom: 24px;
+}
+
+.about-card p {
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+.about-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    margin-bottom: 30px;
+}
+
+.about-box h4 {
+    margin: 0 0 8px;
+    font-size: 17px;
+    color: #0b3b3b;
+}
+
+.about-box p, .about-box li {
+    font-size: 14px;
+    color: rgba(0,0,0,0.75);
+}
+
+.about-box ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.cta-about {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.cta-about .btn {
+    padding: 12px 20px;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
